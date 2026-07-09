@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rdsa-nv.github.io/isaac-lab-policy-of-the-week/sitemap.xml

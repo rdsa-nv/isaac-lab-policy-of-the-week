@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "issue": 1,
+  "published": "2026-07-09",
+  "name": "H1 walks the rough stuff",
+  "task": "Isaac-Velocity-Rough-H1-v0",
+  "robot": "Unitree H1",
+  "policy": {
+    "algorithm": "PPO",
+    "runner": "RSL-RL",
+    "checkpoint_iteration": 2999,
+    "actor_architecture": [256, 512, 256, 128, 19],
+    "checkpoint_file": "h1-rough-rsl-rl-iter-2999.pt",
+    "checkpoint_sha256": "054f5de730d8b2fcb56a602864b5cb5d50074946cfa98278f588ea17f30b66e7",
+    "checkpoint_license": null,
+    "checkpoint_license_note": "No separate model-card license is published; download remains on the original NVIDIA-hosted endpoint."
+  },
+  "runtime": {
+    "isaac_lab": "3.0 Beta (develop)",
+    "isaac_sim": "6.0.0",
+    "isaac_lab_revision": "9e4e62c900c29565cb6f804d7bca7cfd64df99ed",
+    "physics": "PhysX"
+  },
+  "source": {
+    "repository": "https://github.com/isaac-sim/IsaacLab",
+    "checkpoint_url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/IsaacLab/PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Rough-H1-v0/checkpoint.pt",
+    "runner_config_path": "source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/h1/agents/rsl_rl_ppo_cfg.py",
+    "runtime_license": "BSD-3-Clause"
+  },
+  "rollout": {
+    "task": "Isaac-Velocity-Rough-H1-Play-v0",
+    "seed": 42,
+    "num_envs": 1,
+    "source_frames": 360,
+    "source_fps": 50,
+    "duration_seconds": 7.2,
+    "command_linear_velocity_x": 0.6,
+    "terrain_rows": 1,
+    "terrain_columns": 1,
+    "camera_eye": [5.0, -6.0, 2.8],
+    "camera_lookat": [1.5, 0.0, 0.9]
+  },
+  "rollout_relationship": "The published clip was recorded from the exact referenced checkpoint with the standard Isaac Lab RSL-RL player."
+}
